@@ -25,8 +25,8 @@ Instead of assigning permissions one person at a time, I created a security grou
 ### Step 2: Create a Staff Account & Assign a License
 1. Went to **Identity** > **Users** > **All users** > **New user** > **Create new user**.
 2. Entered user details:
-   - **User principal name:** `kofi.mensah@OtuoEnterprise.onmicrosoft.com`
-   - **Display name:** `Kofi Mensah` *(Lab test profile)*
+   - **User principal name:** `Gucci.six@OtuoEnterprise.onmicrosoft.com`
+   - **Display name:** `Gucci Six` *(Lab test profile)*
    - **Job title:** `Tier 2 IT Support Specialist`
    - **Department:** `IT Operations`
 3. Under **Assignments**, assigned a **Microsoft 365 Business Premium** license and added the user to the **`Tier2-Helpdesk-Support`** security group.
