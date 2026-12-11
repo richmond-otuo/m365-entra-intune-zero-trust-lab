@@ -42,3 +42,5 @@ Instead of assigning permissions one person at a time, I created a security grou
 - **Group Membership:** Confirmed `kofi.mensah` appears under `Tier2-Helpdesk-Support` > **Members**.
 - **Active Role Scope:** Confirmed `Helpdesk Administrator` is listed as **Active** at the directory scope.
 - **Audit Trail:** Verified creation events in **Entra ID > Monitoring & health > Audit logs** (`Add user`, `Add member to group`, `Add member to role`).
+
+![Entra ID Security Group and RBAC User Assignment](../screenshots/entra-rbac-group.jpg)
