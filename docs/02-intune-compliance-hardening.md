@@ -34,3 +34,5 @@ Unsecured laptops and unknown USB flash drives are two of the easiest ways malwa
 ## Verification & Security Check
 - **Policy Status:** Confirmed both `Corporate-Device-Compliance` and `Corporate-Workstation-Hardening` appear as **Active / Assigned** in the Intune portal.
 - **Zero Trust Readiness:** Verified that the compliance state (`Compliant` vs. `Not compliant`) is ready to act as a gatekeeper for Conditional Access rules in Module 03.
+
+![Microsoft Intune Windows 10/11 Device Compliance Policy](../screenshots/intune-compliance-usb.jpg)
